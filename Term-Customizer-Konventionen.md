@@ -6,3 +6,16 @@ Das Sprachfile umfasst die Grundbegriffe Decidims und wird direkt im File, d.h. 
 ## Sprachfile bearbeiten
 Das Sprachfile kann direkt über Github angepasst werden. Es befindet sich im Ordner `Config>Locales>de.yml` (Deutsch)
 **Vorsicht:** Eine fehlerhafte Bearbeitung des Sprachfiles (z.B. Auslassen eines Anführungszeichens) kann folgenschwere Konsequenzen für die Plattform haben, beispielsweise dass die betroffenen Seiten nicht mehr geladen werden können. Deshalb sollten die Änderung vor einem Merge jeweils überprüft werden.
+
+# Second-Level: Term-Customizer
+_Erklärung Term-Customizer_
+## Tenantübergreifende Übersetzungen
+Das Sprachfile umfasst nicht alle Übersetzungen der Plattform.
+-> Aktuelle Version hier hochladen!
+-> Bezeichnung als `system`
+## Tenantspezifische Übersetzungen
+-> Bezeichnung mit Name des Tenants
+## Integrations- und produktionsabhängige Übersetzungen
+-> Bezeichnung mit Names des Tenants und _int oder _prod
+## Prozess- bzw. organisationsabhängige Übersetzungen
+-> Bezeichnung mit Beschreibung und Name, z.B. `Prozess_Stadtidee`
