@@ -14,6 +14,9 @@ Decidim listet nicht alle Grundübersetzungen im Sprachfile auf und verwendet te
 ### Konvention
 Bezeichnung als `admin_Setname`. 
 Beispiel: `admin_Veranstaltungen` -> Bezeichnet das Set der angepassten Begriffe in der Vorschlagskomponente.
+### Download
+Hier können die aktuellen Sets heruntergeladen werden: Download
+**Falls Anpassungen an diesen Sets für alle Plattformen vorgenommen werden, bitte erneut hochladen. Ansonsten Begriffe mit eigenen Sets überschreiben.**
 ## Tenantspezifische Übersetzungen
 -> Bezeichnung mit Name des Tenants
 ## Integrations- und produktionsabhängige Übersetzungen
