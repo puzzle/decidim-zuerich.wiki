@@ -35,3 +35,8 @@ Beispiele:
 * `x_prozess_Stadtidee`: Anpassungen am Prozess "Stadtidee"
 * `x_prozess_Stadtidee_Budget`: Anpassungen am Budgetmodul im Prozess "Stadtidee"
 * `x_organisation_QVwiedikon`: Anpassungen an der Organisation "QV Wiedikon"
+## Nicht (mehr) verwendete Transaletion Sets
+Nach abgeschlossenen Prozessen bzw. bei nicht mehr verwendeten Organisationen können die Term-Customizer Sets entweder gelöscht werden, oder archiviert werden, etwa wenn der Prozess noch im Backend ersichtlich bleibt. Es kann auch sein, dass ein Set vorübergehend nicht verwendet wird und "auf die Seite geschoben" werden muss. In diesem Fall ist es wichtig, dass der Scope auf eine unveröffentlichte Komponente zeigt.
+### Konvention
+* Nicht mehr verwendet: `z_ARCHIVIERT_Prozessname`
+* Vorübergehend nicht verwendet: `z_NICHTVERWENDET_Prozessname`
