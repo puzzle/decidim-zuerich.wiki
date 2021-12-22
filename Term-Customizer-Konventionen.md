@@ -8,9 +8,9 @@ Das Sprachfile kann direkt über Github angepasst werden. Es befindet sich im Or
 **Vorsicht:** Eine fehlerhafte Bearbeitung des Sprachfiles (z.B. Auslassen eines Anführungszeichens) kann folgenschwere Konsequenzen für die Plattform haben, beispielsweise dass die betroffenen Seiten nicht mehr geladen werden können. Deshalb sollten die Änderung vor einem Merge jeweils überprüft werden.
 
 # Second-Level: Term-Customizer
-_Erklärung Term-Customizer_
+Alle weiteren Übersetzungen (Grundübersetzungen, Tenant- und Prozessanpassungen) können mit dem Plugin Term-Customizer im Decidim-Backend bearbeitet werden. 
 ## Tenantübergreifende Übersetzungen
-Das Sprachfile umfasst nicht alle Übersetzungen der Plattform.
+Decidim listet nicht alle Grundübersetzungen im Sprachfile auf und verwendet teilweise fehlerhafte übersetzte Begriffe. Deshalb sind auch hier Anpassungen notwendig. Diese Übersetzungen sollen auf allen Plattformen den gleichen Stand aufweisen. Aus diesem Grund werden die jeweils aktuellen Grundübersetzungen als .Zip hier hochgeladen und können so auf Quartier- und Mitwirken-Plattform in der Int- und Prod-Umgebungen importiert werden.
 -> Aktuelle Version hier hochladen!
 -> Bezeichnung als `system`
 ## Tenantspezifische Übersetzungen
