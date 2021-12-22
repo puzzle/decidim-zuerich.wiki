@@ -15,8 +15,8 @@ Decidim listet nicht alle Grundübersetzungen im Sprachfile auf und verwendet te
 Bezeichnung als `admin_Setname`. <br>
 Beispiel: `admin_Veranstaltungen` -> Bezeichnet das Set der angepassten Begriffe in der Vorschlagskomponente.
 ### Download
-Hier können die aktuellen Sets heruntergeladen werden: Download (Stand 22.12.21)
-<iframe src="https://drive.google.com/file/d/1cExEeC8c20F5RycbNinHo1fSPYoROzzo/preview" width="640" height="480" allow="autoplay"></iframe> <br>
+Hier können die aktuellen Sets heruntergeladen werden: [Download (Stand 22.12.21)](https://drive.google.com/file/d/1cExEeC8c20F5RycbNinHo1fSPYoROzzo/view?usp=sharing)
+<br>
 **Falls Anpassungen an diesen Sets für alle Plattformen vorgenommen werden, bitte erneut hochladen. Ansonsten Begriffe mit eigenen Sets überschreiben.**
 ## Tenantspezifische Übersetzungen
 Gewisse Sets gelten für die ganze Plattform (Mitwirken- oder Quartierplattform), sowohl für die Integrations- als auch für die Produktionsumgebung
