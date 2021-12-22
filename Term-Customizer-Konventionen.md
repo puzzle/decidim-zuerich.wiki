@@ -12,14 +12,25 @@ Alle weiteren Übersetzungen (Grundübersetzungen, Tenant- und Prozessanpassunge
 ## Tenantübergreifende Übersetzungen
 Decidim listet nicht alle Grundübersetzungen im Sprachfile auf und verwendet teilweise fehlerhafte übersetzte Begriffe. Deshalb sind auch hier Anpassungen notwendig. Diese Übersetzungen sollen auf allen Plattformen den gleichen Stand aufweisen. Aus diesem Grund werden die jeweils aktuellen Grundübersetzungen als .Zip hier hochgeladen und können so auf Quartier- und Mitwirken-Plattform in der Int- und Prod-Umgebungen importiert werden.
 ### Konvention
-Bezeichnung als `admin_Setname`. 
+Bezeichnung als `admin_Setname`. <br>
 Beispiel: `admin_Veranstaltungen` -> Bezeichnet das Set der angepassten Begriffe in der Vorschlagskomponente.
 ### Download
-Hier können die aktuellen Sets heruntergeladen werden: Download
+Hier können die aktuellen Sets heruntergeladen werden: Download (Stand 22.12.21) <br>
 **Falls Anpassungen an diesen Sets für alle Plattformen vorgenommen werden, bitte erneut hochladen. Ansonsten Begriffe mit eigenen Sets überschreiben.**
 ## Tenantspezifische Übersetzungen
--> Bezeichnung mit Name des Tenants
+Gewisse Sets gelten für die ganze Plattform (Mitwirken- oder Quartierplattform), sowohl für die Integrations- als auch für die Produktionsumgebung
+### Konvention
+Bezeichnung mit Plattformnamen.
+Beispiel: `mitwirken_mailer` -> Bezeichnet Anpassungen an den versendeten Mail-Benachrichtigungen auf der «Mitwirken an Zürichs Zukunft» Plattform.
 ## Integrations- und produktionsabhängige Übersetzungen
--> Bezeichnung mit Names des Tenants und _int oder _prod
+Gewisse Sets gelten ausschliesslich für die Integrations oder Produktionsumgebung eines Tenants.
+### Konvention
+Bezeichnung mit Names des Tenants und _int oder _prod.
+Beispiel: `mitwirken_int_hilfeseite` -> Bezeichnet Anpassungen an der Hilfeseite der Integrationsumgebung uf der «Mitwirken an Zürichs Zukunft» Plattform.
 ## Prozess- bzw. organisationsabhängige Übersetzungen
--> Bezeichnung mit Beschreibung und Name, z.B. `Prozess_Stadtidee`
+### Konvention
+Bezeichnung mit `x_type_name`. Bezeichnet Anpassungen die nur auf dieser Plattform gemacht werden. Falls innerhalb eines Prozesses/einer Organisation noch gescoped wird, wird die Komponente dem Prozess/der Organisation angehängt
+Beispiele:
+* `x_prozess_Stadtidee`: Anpassungen am Prozess "Stadtidee"
+* `x_prozess_Stadtidee_Budget`: Anpassungen am Budgetmodul im Prozess "Stadtidee"
+* `x_organisation_QVwiedikon`: Anpassungen an der Organisation "QV Wiedikon"
