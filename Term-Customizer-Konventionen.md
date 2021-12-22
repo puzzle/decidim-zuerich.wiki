@@ -20,16 +20,17 @@ Hier können die aktuellen Sets heruntergeladen werden: Download (Stand 22.12.21
 ## Tenantspezifische Übersetzungen
 Gewisse Sets gelten für die ganze Plattform (Mitwirken- oder Quartierplattform), sowohl für die Integrations- als auch für die Produktionsumgebung
 ### Konvention
-Bezeichnung mit Plattformnamen.
+Bezeichnung mit Plattformnamen.<br>
 Beispiel: `mitwirken_mailer` -> Bezeichnet Anpassungen an den versendeten Mail-Benachrichtigungen auf der «Mitwirken an Zürichs Zukunft» Plattform.
 ## Integrations- und produktionsabhängige Übersetzungen
 Gewisse Sets gelten ausschliesslich für die Integrations oder Produktionsumgebung eines Tenants.
 ### Konvention
-Bezeichnung mit Names des Tenants und _int oder _prod.
+Bezeichnung mit Names des Tenants und _int oder _prod.<br>
 Beispiel: `mitwirken_int_hilfeseite` -> Bezeichnet Anpassungen an der Hilfeseite der Integrationsumgebung uf der «Mitwirken an Zürichs Zukunft» Plattform.
 ## Prozess- bzw. organisationsabhängige Übersetzungen
+Bezeichnet Anpassungen die nur auf dieser Plattform gemacht werden.
 ### Konvention
-Bezeichnung mit `x_type_name`. Bezeichnet Anpassungen die nur auf dieser Plattform gemacht werden. Falls innerhalb eines Prozesses/einer Organisation noch gescoped wird, wird die Komponente dem Prozess/der Organisation angehängt
+Bezeichnung mit `x_type_name`. Falls innerhalb eines Prozesses/einer Organisation noch gescoped wird, wird die Komponente dem Prozess/der Organisation angehängt.<br>
 Beispiele:
 * `x_prozess_Stadtidee`: Anpassungen am Prozess "Stadtidee"
 * `x_prozess_Stadtidee_Budget`: Anpassungen am Budgetmodul im Prozess "Stadtidee"
