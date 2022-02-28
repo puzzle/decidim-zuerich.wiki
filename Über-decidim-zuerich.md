@@ -5,15 +5,16 @@ Decidim-Zuerich stellt die Codebasis für die Plattform «Mitwirken an Zürichs 
 
 Die Plattform wird von der Stadtentwicklung Zürich (STEZ) betrieben. Mitwirkungsprozesse werden in der Verantwortung der jeweils zuständigen Dienstabteilungen oder Organisationseinheiten aufgesetzt und verwaltet.
 
-Im Auftrag der STEZ und der OIZ übernimmt der Verein Urban Equipe  die Rolle des «Product Owners» und leitet die Plattformentwicklung. Technischer Partner ist die Firma Puzzle ITC , welche die technische Entwicklung und das Hosting der Plattform übernimmt. 
+Im Auftrag der STEZ und der OIZ übernimmt der Verein [Urban Equipe](https://www.urban-equipe.ch)  die Rolle des «Product Owners» und leitet die Plattformentwicklung. Technischer Partner ist die Firma [Puzzle ITC](https://www.puzzle.ch/de/home) , welche die technische Entwicklung und das Hosting der Plattform übernimmt. 
 
-Für die Plattform «meinquartier.zuerich» ist die Innosmith GmbH «Product Owner».
+Für die Plattform «meinquartier.zuerich» ist die [Innosmith GmbH](https://innosmith.ch) «Product Owner».
 
 # Produktionsseiten
-1. https://mitwirken.stadt-zuerich.ch
-2. https://meinquartier.zuerich
+1. [https://mitwirken.stadt-zuerich.ch](https://mitwirken.stadt-zuerich.ch)
+2. [https://meinquartier.zuerich](https://meinquartier.zuerich)
 
 # Wiki-Inhalt
 
-* Prozessdokumentation
+* Prozessdokumentation: Entwicklungsablauf
 * Dokumentation zum Term-Customizer
+* CSS-Änderungen mit Decidim Awesome
