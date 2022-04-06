@@ -5,7 +5,7 @@ Das Grundsprachfile ist das [Crowdin](https://crowdin.com/project/decidim)-Sprac
 1) einer Eingabe direkt auf Crowdin (kommt allen Decidim Usern zu Gute)
 2) durch eine der nachfolgenden Ebenen (prioritär bei diesem Projekt).
 
-#Second-Level: Decidim Sprachfile
+# Second-Level: Decidim Sprachfile
 Das Sprachfile umfasst die Grundbegriffe Decidims und wird direkt im File, d.h. im Code und nicht über Decidim, angepasst. Das wird automatisch für alle Tenants übernommen. Deshalb sollte das Sprachfile die absolut essenziellen Begriffe, welche für alle Plattformen gleich benutzt werden, aufführen. Es sollte, auch aufgrund möglicher schwerwiegender Auswirkungen auf die Plattform, so selten wie möglich angepasst werden (z.B. wenn nach einem neuen Decidim Update Übersetzungen fehlen bzw. aktualisiert werden müssen). Das Sprachfile bildet die Grundlage der Überschreibungen durch den Term-Customizer.
 
 ## Sprachfile bearbeiten
