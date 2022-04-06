@@ -16,5 +16,5 @@ Für die Plattform «meinquartier.zuerich» ist die [Innosmith GmbH](https://inn
 # Wiki-Inhalt
 
 * [Prozessdokumentation Entwicklung](https://github.com/puzzle/decidim-zuerich/wiki/Prozessdokumentation)
-* [Dokumentation Term Customizer](https://github.com/puzzle/decidim-zuerich/wiki/Sprachfiles-&-Term-Customizer-Konventionen)
+* [Dokumentation Sprachliche Anpassungen (Sprachfiles & Term Customizer](https://github.com/puzzle/decidim-zuerich/wiki/Sprachfiles-&-Term-Customizer-Konventionen)
 * CSS-Änderungen mit Decidim Awesome
