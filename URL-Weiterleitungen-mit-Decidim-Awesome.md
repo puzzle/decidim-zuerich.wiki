@@ -11,6 +11,7 @@ URL Weiterleitungen können nur von Plattformadmins eingerichtet werden.
 3. Unter «Origin» die gewünschte, neu zu erstellende URL eintragen. Einzutragen sind absolute Pfade, d.h. der Teil, der nach der Domain folgt. Wenn als `mitwirken.stadt-zuerich.ch/umfrage` eingerichtet werden soll, muss `/umfrage` eingetragen werden.
 4. Unter «Destination» die gewünschte Zielseite eintragen. Diese Seite muss bereits bestehen.
 5. Wenn «Active» angekreuzt ist, läuft die Weiterleitung.
+6. Weiterleitung sichern. Ein Click auf «Umleitungen prüfen» überprüft, ob die Umleitungen wie gewünscht funktionieren.
 
 ## Regeln
 * Als Origin darf keine bereits bestehende Seite angegeben werden. Dies deshalb, weil die Seite sonst missbräulich verwendet werden kann.
