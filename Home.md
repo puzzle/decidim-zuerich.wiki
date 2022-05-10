@@ -16,6 +16,7 @@ Für die Plattform «meinquartier.zuerich» ist die [Innosmith GmbH](https://inn
 # Wiki-Inhalt
 
 * [Prozessdokumentation Entwicklung](https://github.com/puzzle/decidim-zuerich/wiki/Prozessdokumentation)
+* [Prozesse/Organisationen von INT auf PROD wechseln](https://github.com/puzzle/decidim-zuerich/wiki/Prozess-Organisation-wechseln-von-Produktion-auf-Integration)
 * [Dokumentation Sprachliche Anpassungen (Sprachfiles & Term Customizer)](https://github.com/puzzle/decidim-zuerich/wiki/Sprachfiles-&-Term-Customizer-Konventionen)
 * CSS-Änderungen mit Decidim Awesome
 * [URL-Weiterleitungen mit Decidim Awesome](https://github.com/puzzle/decidim-zuerich/wiki/URL-Weiterleitungen-mit-Decidim-Awesome)
