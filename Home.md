@@ -20,3 +20,4 @@ Für die Plattform «meinquartier.zuerich» ist die [Innosmith GmbH](https://inn
 * [Dokumentation Sprachliche Anpassungen (Sprachfiles & Term Customizer)](https://github.com/puzzle/decidim-zuerich/wiki/Sprachfiles-&-Term-Customizer-Konventionen)
 * CSS-Änderungen mit Decidim Awesome
 * [URL-Weiterleitungen mit Decidim Awesome](https://github.com/puzzle/decidim-zuerich/wiki/URL-Weiterleitungen-mit-Decidim-Awesome)
+* [Umgang mit Spam](https://github.com/puzzle/decidim-zuerich/wiki/Umgang-mit-Spam-Accounts)
