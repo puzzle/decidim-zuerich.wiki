@@ -1,4 +1,4 @@
-Decidim-Zuerich stellt die Codebasis für die Plattform «Mitwirken an Zürichs Zukunft» und «meinquartier.zuerich» der Stadt Zürich. 
+Decidim-Zuerich stellt die Codebasis für die Plattform «Mitwirken an Zürichs Zukunft» und «meinquartier.zuerich» der Stadt Zürich. Dieses Wiki beschreibt die Zürich-spezifischen Anpassungen und Abläufe, welche sich von Decidim-Core-Umgebungen unterscheiden können. 
 
 # Über Decidim-Zuerich
 «Mitwirken an Zürichs Zukunft» ist die E-Partizipationsplattform der Stadtverwaltung Zürich. In einer Zusammenarbeit zwischen der Stadtentwicklung Zürich  (STEZ) und der Organisation und Informatik Zürich  (OIZ) wurde die Plattform als Teil des Strategie-Schwerpunkts «Smarte Partizipation erproben » der Smart City Strategie aufgebaut.
