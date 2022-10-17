@@ -7,6 +7,7 @@ Eine Weiterleitung einzurichten ist relativ einfach. Zunächst muss ein neuer Mi
 * **Kurzbeschreibung**: Die ersten Zeilen davon können auf der Prozessübersichtsseite erscheinen. Am besten hier den Claim des Prozesses oder einen sehr kurzen Beschreibungstext einfügen.
 * **Datum**: Diese Einstellung wird für die Sortierung des Prozesses benötigt.
 * **Ankündigung**: Hier wird die Weiterleitung einrichtet. Die Weiterleitung wird aktiviert, sofern die Weiterleitung mit drei Bindestrichen beginnt und endet. Sie leitet auf einen in der Ankündigung platzierten Link weiter. Es wird empfohlen, folgenden Text zu übernehmen: 
+
 DE: 
 > --- Dieser Mitwirkungsprozess fand nicht auf “Mitwirken an Zürichs Zukunft» statt. Sie werden automatisch zur Website der zuständigen Dienststelle weitergeleitet. `Den folgenden Satz als Link zur gewünschten Seite einrichten:` Falls die Weiterleitung nicht funktioniert, klicken Sie hier. ---
 
