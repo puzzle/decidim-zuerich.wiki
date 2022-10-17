@@ -2,15 +2,16 @@ Noch nicht alle städtischen Mitwirkungsprozesse werden über Decidim durchgefü
 
 ## Weiterleitung einrichten
 Eine Weiterleitung einzurichten ist relativ einfach. Zunächst muss ein neuer Mitwirkungsprozess geschaffen werden. Dies stellt sicher, dass der Prozess auch richtig von Decidim verarbeitet wird (z.B. in der Datumsverarbeitung). Folgende Inhalte müssen eingefügt werden:
-* Titel: der Titel des Prozesses, dieser wird in der Prozessübersicht dargestellt.
-* Hauptbild: wird ebenfalls in der Prozessübersicht dargestellt.
-* Kurzbeschreibung: Die ersten Zeilen davon können auf der Prozessübersichtsseite erscheinen. Am besten hier den Claim des Prozesses oder einen sehr kurzen Beschreibungstext einfügen.
-* Datum: Diese Einstellung wird für die Sortierung des Prozesses benötigt.
-* Ankündigung: Hier wird die Weiterleitung einrichtet. Die Weiterleitung wird aktiviert, sofern die Weiterleitung mit drei Bindestrichen beginnt und endet. Sie leitet auf einen in der Ankündigung platzierten Link weiter. Es wird empfohlen, folgenden Text zu übernehmen: 
+* **Titel**: der Titel des Prozesses, dieser wird in der Prozessübersicht dargestellt.
+* **Hauptbild**: wird ebenfalls in der Prozessübersicht dargestellt.
+* **Kurzbeschreibung**: Die ersten Zeilen davon können auf der Prozessübersichtsseite erscheinen. Am besten hier den Claim des Prozesses oder einen sehr kurzen Beschreibungstext einfügen.
+* **Datum**: Diese Einstellung wird für die Sortierung des Prozesses benötigt.
+* **Ankündigung**: Hier wird die Weiterleitung einrichtet. Die Weiterleitung wird aktiviert, sofern die Weiterleitung mit drei Bindestrichen beginnt und endet. Sie leitet auf einen in der Ankündigung platzierten Link weiter. Es wird empfohlen, folgenden Text zu übernehmen: 
 DE: 
-> --- Dieser Mitwirkungsprozess fand nicht auf “Mitwirken an Zürichs Zukunft» statt. Sie werden automatisch zur Website der zuständigen Dienststelle weitergeleitet. `Den folgenden Satz als Link zur gewünschten Seite einrichten` Falls die Weiterleitung nicht funktioniert, klicken Sie hier. ---
+> --- Dieser Mitwirkungsprozess fand nicht auf “Mitwirken an Zürichs Zukunft» statt. Sie werden automatisch zur Website der zuständigen Dienststelle weitergeleitet. `Den folgenden Satz als Link zur gewünschten Seite einrichten:` Falls die Weiterleitung nicht funktioniert, klicken Sie hier. ---
+
 EN:
-> ---This participation process did not take place on "Mitwirken an Zürichs Zukunft". You will be automatically redirected to the website of the responsible authority. [If the redirect does not work, click here.](https://www.vbz-mitreden.ch/pikmi)---
+> ---This participation process did not take place on "Mitwirken an Zürichs Zukunft". You will be automatically redirected to the website of the responsible authority. `Set up the following sentence as a link to the desired page:` If the redirect does not work, click here.---
 
 Alle weiteren Felder werden anschliessend verborgen. Zwingend notwendige Felder können mit irgendeinem Text gefüllt werden.
 
