@@ -1,0 +1,21 @@
+Noch nicht alle städtischen Mitwirkungsprozesse werden über Decidim durchgeführt. Dennoch stellt die Decidim-Plattform nun das zentrale Mitwirkungsportal der Stadt Zürich dar und soll Auskunft über alle laufenden Prozesse geben. Aus diesem Grund wurde eine Möglichkeit eingeführt, dass Prozesse automatisch auf externe Seiten weiterleiten.
+
+## Weiterleitung einrichten
+Eine Weiterleitung einzurichten ist relativ einfach. Zunächst muss ein neuer Mitwirkungsprozess geschaffen werden. Dies stellt sicher, dass der Prozess auch richtig von Decidim verarbeitet wird (z.B. in der Datumsverarbeitung). Folgende Inhalte müssen eingefügt werden:
+* Titel: der Titel des Prozesses, dieser wird in der Prozessübersicht dargestellt.
+* Hauptbild: wird ebenfalls in der Prozessübersicht dargestellt.
+* Kurzbeschreibung: Die ersten Zeilen davon können auf der Prozessübersichtsseite erscheinen. Am besten hier den Claim des Prozesses oder einen sehr kurzen Beschreibungstext einfügen.
+* Datum: Diese Einstellung wird für die Sortierung des Prozesses benötigt.
+* Ankündigung: Hier wird die Weiterleitung einrichtet. Die Weiterleitung wird aktiviert, sofern die Weiterleitung mit drei Bindestrichen beginnt und endet. Sie leitet auf einen in der Ankündigung platzierten Link weiter. Es wird empfohlen, folgenden Text zu übernehmen: 
+DE: 
+> --- Dieser Mitwirkungsprozess fand nicht auf “Mitwirken an Zürichs Zukunft» statt. Sie werden automatisch zur Website der zuständigen Dienststelle weitergeleitet. `Den folgenden Satz als Link zur gewünschten Seite einrichten` Falls die Weiterleitung nicht funktioniert, klicken Sie hier. ---
+EN:
+> ---This participation process did not take place on "Mitwirken an Zürichs Zukunft". You will be automatically redirected to the website of the responsible authority. [If the redirect does not work, click here.](https://www.vbz-mitreden.ch/pikmi)---
+
+Alle weiteren Felder werden anschliessend verborgen. Zwingend notwendige Felder können mit irgendeinem Text gefüllt werden.
+
+Nun kann der Prozess gespeichert (aber noch nicht veröffentlicht) werden.
+
+Damit nun der Decidim-Weiterleitung die Prozessseite nicht erscheint, werden die Inhalte des Prozesses mittels CSS verborgen. Hierzu im Backend Decidim Awesome aufrufen, zu "Eigene Styles" wechseln und das Eingabefeld `miwi_processes_redirects` suchen. Der Prozess kann nun als Einschränkung hinzugefügt werden. Nun erscheint auf der Weiterleitungsseite lediglich die oben gesetzte Ankündigung. Je nach Internetgeschwindigkeit wird die Weiterleitung für wenige Millisekunden bis 1-2 Sekunden angezeigt.
+
+Der Prozess kann nun veröffentlicht werden und die Weiterleitung ist aktiv.
