@@ -1,5 +1,7 @@
 Decidim sieht sich leider seit Ende 2021 einer regelrechten Spam-Welle konfrontiert. Viele Accounts sind harmlos und schaffen einfach ein Profil, andere spammen die Kommentarspalte zu. Reine Werbeprofile sind für die Plattform nicht kritisch, da sie nur dann aufgerufen werden können, wenn explizit nach Ihnen gesucht wird. Bei Accounts hingegen besteht die Gefahr, dass durch die geposteten Beiträge Menschen auf Phishing-Seiten o.ä. weitergeleitet werden. Hier ist es wichtig, möglichst schnell zu reagieren und die Beiträge zu verbergen.
 
+_Update 2022: Mittels [Captcha](https://github.com/OpenSourcePolitics/decidim-module-question_captcha) wurde die Registrierung erschwert,_
+
 ## Beiträge verbergen
 Treten Spam-Beiträge auf, so müssen diese möglichst schnell im Frontend per Click auf das Fähnchen-Icon nebst dem Beitrag/Vorschlag/Nutzenden gemeldet werden. Alle Plattformadmins/moderatoren werden direkt per Mail benachrichtigt und können im Backend unter dem Reiter "Globale Moderationen" den Beitrag verbergen.
 
