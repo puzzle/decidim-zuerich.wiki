@@ -12,7 +12,7 @@ Die Befehle können auch kombiniert werden, bspw. mit `!dropdown! !sort!` um ein
 
 ***
 ## Tickets
-`https://github.com/puzzle/decidim-zuerich/issues/351`
+https://github.com/puzzle/decidim-zuerich/issues/351
 
 ## Commits
 https://github.com/puzzle/decidim-zuerich/commit/7a8414dd53d3c110f0bdd38024cd8d0930e7ca37
