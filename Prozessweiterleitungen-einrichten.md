@@ -21,3 +21,12 @@ Nun kann der Prozess gespeichert (aber noch nicht veröffentlicht) werden.
 Damit nun der Decidim-Weiterleitung die Prozessseite nicht erscheint, werden die Inhalte des Prozesses mittels CSS verborgen. Hierzu im Backend Decidim Awesome aufrufen, zu "Eigene Styles" wechseln und das Eingabefeld `miwi_processes_redirects` suchen. Der Prozess kann nun als Einschränkung hinzugefügt werden. Nun erscheint auf der Weiterleitungsseite lediglich die oben gesetzte Ankündigung. Je nach Internetgeschwindigkeit wird die Weiterleitung für wenige Millisekunden bis 1-2 Sekunden angezeigt.
 
 Der Prozess kann nun veröffentlicht werden und die Weiterleitung ist aktiv.
+
+
+***
+
+## Tickets
+https://github.com/puzzle/decidim-zuerich/issues/152
+
+## Commits
+https://github.com/puzzle/decidim-zuerich/commit/1f52700a6f4ffc2e7c4c02dd54dd08fcf3c8a47a
