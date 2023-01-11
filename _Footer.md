@@ -1,4 +1,4 @@
-#Lizenzen
+# Lizenzen
 ## Decidim
 
 Die Software Decidim wird unter einer [GNU Affero Public License](https://github.com/decidim/decidim/blob/develop/LICENSE-AGPLv3.txt) zur Verfügung gestellt.
