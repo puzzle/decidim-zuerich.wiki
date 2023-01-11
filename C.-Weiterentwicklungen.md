@@ -1,5 +1,7 @@
 Für den Betrieb der beiden Plattformen in Zürich wurden Weiterentwicklungen an Decidim vorgenommen. Diese Weiterentwicklungen können mit dem Label "[Enhancement](https://github.com/puzzle/decidim-zuerich/issues?q=label%3Aenhancement+)" getracked werden und werden mit einem Eintrag auf dieser Seite begleitet.
 
+***
+
 # C.1 MeinQuartier: Anpassen von Banner-Images
 Auf MeinQuartier besteht das Banner auf der Startseite aus einem HTML-Block (siehe Bild). Deshalb greift das unter «Hauptbild» geladene Image nicht automatisch.
 
@@ -9,6 +11,8 @@ Um das Hauptbild anzupassen, müssen folgende Schritte durchgeführt werden:
 1. Ein neues Bild unter Startseite > Hauptbild hochladen und speichern
 2. Auf dieses Bild rechtsklicken und die URL (beginnt mit: https://meinquartier.zuerich/rails/active_storage/ ) kopieren.
 3. URL im HTML Block 3 beim background-image einfügen.
+
+***
 
 # C.2 Prozesskacheln auf externe Websites weiterleiten
 
