@@ -183,3 +183,8 @@ URL Weiterleitungen können nur von Plattformadmins eingerichtet werden.
 * Als Origin darf keine bereits bestehende Seite angegeben werden. Dies deshalb, weil die Seite sonst missbräulich verwendet werden kann.
 * Jeder Origin darf nur einmal vorkommen.
 * Die Option «Pass Query» kann weiterführende Informationen weiterleiten. Beispiel: Wenn über die Analytics erhoben werden soll, wie viele Besuchende ein Plakat QR-Code generiert, kann eine Query eingerichtet werden. Dies erfordert jedoch weiterführende Konfigurationen.
+
+***
+
+# A.5 Ablauf Transfer eines Prozesses von der Test- auf die Liveumgebung
+_folgt_
