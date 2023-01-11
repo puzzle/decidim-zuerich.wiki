@@ -25,3 +25,10 @@ Zwei Hauptkonzepte liegen der Architektur von Decidim zugrunde:
 
 * Partizipationsräume: Hier finden Ihre partizipativen Prozesse statt. Jeder Partizipationsraum hat eine Präsentationsseite, und je nach Art des Raums gibt es unterschiedliche Layout-Möglichkeiten. 
 * Die partizipativen Komponenten sind die verschiedenen Module, die Sie innerhalb der partizipativen Räume einsetzen können, indem Sie sie aktivieren.
+
+# Wiki-Inhalt
+
+Dieses Wiki ist in drei Teile gegliedert:
+**[A. Prozessdokumentation](https://github.com/puzzle/decidim-zuerich/wiki/A.-Prozessdokumentation)**: Informationen über Abläufe und Prozesse in der Entwicklung und im Betrieb der Plattformen in der Stadt Zürich.
+**[B. Manual](https://github.com/puzzle/decidim-zuerich/wiki/B.-Decidim-Manual)**: Allgemeine Anleitungen zum Gebrauch von Decidim zum Download
+**[C. Weiterentwicklungen](https://github.com/puzzle/decidim-zuerich/wiki/C.-Weiterentwicklungen)**: Dokumentation der Zürich-spezifischen Weiterentwicklungen (entspricht diesem Repo)
