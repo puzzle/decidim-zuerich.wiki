@@ -1,6 +1,6 @@
 Für den Betrieb der beiden Plattformen in Zürich wurden Weiterentwicklungen an Decidim vorgenommen. Diese Weiterentwicklungen können mit dem Label "[Enhancement](https://github.com/puzzle/decidim-zuerich/issues?q=label%3Aenhancement+)" getracked werden und werden mit einem Eintrag auf dieser Seite begleitet.
 
-# 4.1 MeinQuartier: Anpassen von Banner-Images
+# C.1 MeinQuartier: Anpassen von Banner-Images
 Auf MeinQuartier besteht das Banner auf der Startseite aus einem HTML-Block (siehe Bild). Deshalb greift das unter «Hauptbild» geladene Image nicht automatisch.
 
 <img width="1246" alt="Bildschirm­foto 2022-12-19 um 09 16 21" src="https://user-images.githubusercontent.com/60926257/208378906-50b2861c-8c38-4012-90ec-d9849bba2795.png">
@@ -10,7 +10,7 @@ Um das Hauptbild anzupassen, müssen folgende Schritte durchgeführt werden:
 2. Auf dieses Bild rechtsklicken und die URL (beginnt mit: https://meinquartier.zuerich/rails/active_storage/ ) kopieren.
 3. URL im HTML Block 3 beim background-image einfügen.
 
-# 4.2 Prozesskacheln auf externe Websites weiterleiten
+# C.2 Prozesskacheln auf externe Websites weiterleiten
 
 Noch nicht alle städtischen Mitwirkungsprozesse werden über Decidim durchgeführt. Dennoch stellt die Decidim-Plattform nun das zentrale Mitwirkungsportal der Stadt Zürich dar und soll Auskunft über alle laufenden Prozesse geben. Aus diesem Grund wurde eine Möglichkeit eingeführt, dass Prozesse automatisch auf externe Seiten weiterleiten.
 
