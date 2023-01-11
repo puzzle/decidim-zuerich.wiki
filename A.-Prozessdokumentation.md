@@ -1,4 +1,4 @@
-# 2.1 Github-Workflow
+# A.1 Github-Workflow
 Wir arbeiten Ticket-basiert unter Projects - «Umsetzung 2022» (für «Mitwirken an Zürichs Zukunft») und «Quartierplattform». Der Workflow eines Tickets (auch Issue genannt) verläuft durch die folgenden Spalten von links nach rechts.
 
 > Hinweis: Vielen Dank an die [Stadt Luzern](https://github.com/stadtluzern/decidim-ocl/wiki), von denen wir diese Prozessdokumentation übernehmen und anpassen durften.
@@ -76,7 +76,7 @@ Ein Feature, das in bedeutenden Merkmalen vom Core abweicht. Diese Features werd
 
 ***
 
-# 2.2 Umgang mit Spam-Accounts
+# A.2 Umgang mit Spam-Accounts
 Decidim sieht sich leider seit Ende 2021 einer regelrechten Spam-Welle konfrontiert. Viele Accounts sind harmlos und schaffen einfach ein Profil, andere spammen die Kommentarspalte zu. Reine Werbeprofile sind für die Plattform nicht kritisch, da sie nur dann aufgerufen werden können, wenn explizit nach Ihnen gesucht wird. Bei Accounts hingegen besteht die Gefahr, dass durch die geposteten Beiträge Menschen auf Phishing-Seiten o.ä. weitergeleitet werden. Hier ist es wichtig, möglichst schnell zu reagieren und die Beiträge zu verbergen.
 
 _Update 2022: Mittels [Captcha](https://github.com/OpenSourcePolitics/decidim-module-question_captcha) wurde die Registrierung erschwert._
@@ -103,7 +103,7 @@ Somit können Accounts effizient gefunden und blockiert werden
 
 ***
 
-# 2.3 Sprachfiles & Term-Customizer-Konventionen
+# A.3 Sprachfiles & Term-Customizer-Konventionen
 Sprachfiles werden von Decidim direkt in den Code eingebaut. Je nach Tenant/Prozess müssen einzelne Begriffe spezifisch angepasst werden. Hier kommt der Term-Customizer ins Spiel. Um über alle Tenants einen möglichst gleichmässigen Übersetzungsstand und Übersichtlichkeit zu garantieren, wird hier eine Konvention definiert. Sie erstreckt sich von System- bis hinunter zur Prozessebene.
 
 ## Top-Level: Crowdin-Sprachfile
