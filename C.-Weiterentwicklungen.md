@@ -2,7 +2,16 @@ Für den Betrieb der beiden Plattformen in Zürich wurden Weiterentwicklungen an
 
 ***
 
-# C.1 MeinQuartier: Anpassen von Banner-Images
+# C.1 Bilder Upload
+
+Teilweise kann es nötig sein, Bilder hochzuladen und zu verlinken, ohne dass Decidim eine geeignete Bilder-Funktion bietet, wie auf den HTML-Blocks der Startseiten (beispielsweise der Block "Grundlagen der Mitwirkung" auf der «Mitwirken»-Prod-Seite. In diesem Fall muss ein Workaround mit einem Upload-Prozess angewendet werden, um Bilder darzustellen.
+
+1. Gewünschtes Bild in einem unveröffentlichten Prozess hochladen (auf der Mitwirken-Prod ist dieser Prozess als z_admin_dataupload bezeichnet.
+2. Detailansicht des Bildes öffnen (wo Ordner und Bezeichnung eingestellt werden können).
+3. Auf dieses Bild rechtsklicken und die URL (beginnt mit: {plattform-domain}/rails/active_storage/ ) kopieren.
+3. URL im HTML Block 3 beim background-image einfügen.
+
+## MeinQuartier: Anpassen von Banner-Images
 Auf MeinQuartier besteht das Banner auf der Startseite aus einem HTML-Block (siehe Bild). Deshalb greift das unter «Hauptbild» geladene Image nicht automatisch.
 
 <img width="1246" alt="Bildschirm­foto 2022-12-19 um 09 16 21" src="https://user-images.githubusercontent.com/60926257/208378906-50b2861c-8c38-4012-90ec-d9849bba2795.png">
