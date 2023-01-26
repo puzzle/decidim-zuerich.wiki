@@ -45,7 +45,7 @@ Vorschlag: Ein Label namens ready for production
 
 ### Deployment on Production
 
-Deployments finden Mo-Fr statt. Auf Empfehlung von Puzzle nutzen wir hierfür die Mittagszeit, 12:00 bis 13:00 Uhr. Wenn etwas geplant auf die Produktion deployed werden soll, wird dies spätestens am Vortag gemeinsam zwischen der Stadt Zürich (Co-Projektleitung) und Puzzle (help@puzzle.ch, oder mit ScrumMaster oder mit demjenigen Dev, der für den Release arbeitet) festgelegt. Um die Anwender*innen zu informieren, wird zusätzlich im Header gut sichtbar von «Mitwirken an Zürichs Zukunft» **UND** «MeinQuartier.zuerich» eine Ankündigung in den 24h davor gemacht inkl. den wichtigsten Infos zum Update (einfache Release Notes mit allenfalls weitergehenden Infos z.B. im Falle eines Decidim-Updates, geführt als neue Page im Partizipationsprozess "Mitwirken an «Mitwirken an Zürichs Zukunft»"). 
+Deployments finden Mo-Fr statt. Aufgrund der Analyse der Besuchendenzahlen finden Deployemnts am Vorabend, nach 16 Uhr statt. Wenn etwas geplant auf die Produktion deployed werden soll, wird dies spätestens am Vortag gemeinsam zwischen der Stadt Zürich (Co-Projektleitung) und Puzzle (help@puzzle.ch, oder mit ScrumMaster oder mit demjenigen Dev, der für den Release arbeitet) festgelegt. Um die Anwender*innen zu informieren, wird zusätzlich im Header gut sichtbar von «Mitwirken an Zürichs Zukunft» **UND** «MeinQuartier.zuerich» eine Ankündigung in den 24h davor gemacht inkl. den wichtigsten Infos zum Update (einfache Release Notes mit allenfalls weitergehenden Infos z.B. im Falle eines Decidim-Updates, geführt als neue Page im Partizipationsprozess "Mitwirken an «Mitwirken an Zürichs Zukunft»"). 
 
 Im Falle von dringenden Updates ebenfalls in gegenseitiger Abstimmung, jedoch ohne Vorankündigung und ohne einem Tag Vorlaufzeit.
 
@@ -188,3 +188,17 @@ URL Weiterleitungen können nur von Plattformadmins eingerichtet werden.
 
 # A.5 Ablauf Transfer eines Prozesses von der Test- auf die Liveumgebung
 _folgt_
+
+***
+
+# A.6 Übernahme grosser Decidim-Updates
+
+Für das Installieren grosser Decidim-Updates muss erfahrungsgemäss einiges an Zeit reserviert werden, da alle grösseren, Zürich-spezifischen Änderungen überprüft werden müsse. Wir handeln nach folgendem Schema:
+
+1. Einplanen grösserer Updates in die Jahresplanung. Die Releases werden von Decidim frühzeitig kommuniziert und können somit in die Planung einfliessen. Grundsätzlich besteht je ein Release-Termin im Frühling (ca. Ende März) und im Herbst (ca. Oktober/November).
+2. Ist der Release da, müssen die Änderungen durch den PO und den technischen Dienstleister abgeschätzt und eine Aufwandsschätzung für das Update erarbeitet werden. Der technische Dienstleister soll versuchen zu erkennen, welche Änderungen besonders zeitaufwändig bzw. Implikationen für die bereits durchgeführten Anpassungen der Zürcher Plattform mit sich bringen.
+3. Abwarten Aktualisierungen der Module. Als nächstes muss abgewartet werden, bis die Module (z.B. Decidim Awesome und der Term Customizer) ebenfalls auf die neue Decidim-Version gebracht werden.
+4. Dieser Zeitraum soll genutzt werden, um Erfahrungsberichte von Plattformen einzuholen, die das Update bereits durchgeführt haben und dauert erfahrungsgemäss min. 3 Monate.
+5. Sind die Drittmodule auf einem aktuellen Stand, kann mit den eigentlichen Update-Arbeiten begonnen werden. In Absprache mit dem Projektteam und der STEZ wird das Update auf die INT ausgerollt.
+6. Auf der INT wird das Update ausführlich getestet und grössere Änderungen dokumentiert (bspw. im Update-Blog, Anpassung der Manuals). Bei schwerwiegenden Änderungen werden die prozessdurchführende Personen informiert (z.B. per Plattform-Newsletter)
+7. In Absprache mit allen auf der Plattform laufenden Prozess wird ein geeigneter Termin für einen Prod-Release geplant (siehe A.1).
