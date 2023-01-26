@@ -76,30 +76,18 @@ Ein Feature, das in bedeutenden Merkmalen vom Core abweicht. Diese Features werd
 
 ***
 
-# A.2 Umgang mit Spam-Accounts
-Decidim sieht sich leider seit Ende 2021 einer regelrechten Spam-Welle konfrontiert. Viele Accounts sind harmlos und schaffen einfach ein Profil, andere spammen die Kommentarspalte zu. Reine Werbeprofile sind für die Plattform nicht kritisch, da sie nur dann aufgerufen werden können, wenn explizit nach Ihnen gesucht wird. Bei Accounts hingegen besteht die Gefahr, dass durch die geposteten Beiträge Menschen auf Phishing-Seiten o.ä. weitergeleitet werden. Hier ist es wichtig, möglichst schnell zu reagieren und die Beiträge zu verbergen.
+# A.2 Übernahme grosser Decidim-Updates
 
-_Update 2022: Mittels [Captcha](https://github.com/OpenSourcePolitics/decidim-module-question_captcha) wurde die Registrierung erschwert._
+Für das Installieren grosser Decidim-Updates muss erfahrungsgemäss einiges an Zeit reserviert werden, da alle grösseren, Zürich-spezifischen Änderungen überprüft werden müsse. Wir handeln nach folgendem Schema:
 
-## Beiträge verbergen
-Treten Spam-Beiträge auf, so müssen diese möglichst schnell im Frontend per Click auf das Fähnchen-Icon nebst dem Beitrag/Vorschlag/Nutzenden gemeldet werden. Alle Plattformadmins/moderatoren werden direkt per Mail benachrichtigt und können im Backend unter dem Reiter "Globale Moderationen" den Beitrag verbergen.
+1. Einplanen grösserer Updates in die Jahresplanung. Die Releases werden von Decidim frühzeitig kommuniziert und können somit in die Planung einfliessen. Grundsätzlich besteht je ein Release-Termin im Frühling (ca. Ende März) und im Herbst (ca. Oktober/November).
+2. Ist der Release da, müssen die Änderungen durch den PO und den technischen Dienstleister abgeschätzt und eine Aufwandsschätzung für das Update erarbeitet werden. Der technische Dienstleister soll versuchen zu erkennen, welche Änderungen besonders zeitaufwändig bzw. Implikationen für die bereits durchgeführten Anpassungen der Zürcher Plattform mit sich bringen.
+3. Abwarten Aktualisierungen der Module. Als nächstes muss abgewartet werden, bis die Module (z.B. Decidim Awesome und der Term Customizer) ebenfalls auf die neue Decidim-Version gebracht werden.
+4. Dieser Zeitraum soll genutzt werden, um Erfahrungsberichte von Plattformen einzuholen, die das Update bereits durchgeführt haben und dauert erfahrungsgemäss min. 3 Monate.
+5. Sind die Drittmodule auf einem aktuellen Stand, kann mit den eigentlichen Update-Arbeiten begonnen werden. In Absprache mit dem Projektteam und der STEZ wird das Update auf die INT ausgerollt.
+6. Auf der INT wird das Update ausführlich getestet und grössere Änderungen dokumentiert (bspw. im Update-Blog, Anpassung der Manuals). Bei schwerwiegenden Änderungen werden die prozessdurchführende Personen informiert (z.B. per Plattform-Newsletter)
+7. In Absprache mit allen auf der Plattform laufenden Prozess wird ein geeigneter Termin für einen Prod-Release geplant (siehe A.1).
 
-**WICHTIG:** Nicht nur den Beitrag melden, sondern gleich den Nutzenden blockieren!
-
-## Nutzende blockieren
-
-Nutzende können im Backend unter «Benutzer» > Teilnehmer verwaltet werden. Ein Nutzer kann per Click auf das entsprechende Symbol und Angabe einer Begründung gesperrt werden, bspw. mit: 
-
-> Guten Tag,
-> Wir werten Ihr Konto als Spam-Konto. Es wird deshalb blockiert. Falls Sie sich unrecht behandelt fühlen, kontaktieren Sie uns bitte via Kontaktformular. 
-> Freundliche Grüsse, 
-> das «Mitwirken an Zürichs Zukunft»-Team
-
-### Massenhaftes Blockieren
-
-Ab und an lohnt es sich, eine gründliche Suche nach Spam-Accounts zu machen und diese zu löschen. Als «Trick» empfiehlt es sich hier, nach Keywords zu suchen, die die Spam-Accounts häufig im Namen haben. Eine Auswahl:
-`casino, bet, cash, blog, escort, soccer, football, stream, gaming, merch, slots, crypto, coin`
-Somit können Accounts effizient gefunden und blockiert werden
 
 ***
 
@@ -191,14 +179,27 @@ _folgt_
 
 ***
 
-# A.6 Übernahme grosser Decidim-Updates
+# A.6 Umgang mit Spam-Accounts
+Decidim sieht sich leider seit Ende 2021 einer regelrechten Spam-Welle konfrontiert. Viele Accounts sind harmlos und schaffen einfach ein Profil, andere spammen die Kommentarspalte zu. Reine Werbeprofile sind für die Plattform nicht kritisch, da sie nur dann aufgerufen werden können, wenn explizit nach Ihnen gesucht wird. Bei Accounts hingegen besteht die Gefahr, dass durch die geposteten Beiträge Menschen auf Phishing-Seiten o.ä. weitergeleitet werden. Hier ist es wichtig, möglichst schnell zu reagieren und die Beiträge zu verbergen.
 
-Für das Installieren grosser Decidim-Updates muss erfahrungsgemäss einiges an Zeit reserviert werden, da alle grösseren, Zürich-spezifischen Änderungen überprüft werden müsse. Wir handeln nach folgendem Schema:
+_Update 2022: Mittels [Captcha](https://github.com/OpenSourcePolitics/decidim-module-question_captcha) wurde die Registrierung erschwert._
 
-1. Einplanen grösserer Updates in die Jahresplanung. Die Releases werden von Decidim frühzeitig kommuniziert und können somit in die Planung einfliessen. Grundsätzlich besteht je ein Release-Termin im Frühling (ca. Ende März) und im Herbst (ca. Oktober/November).
-2. Ist der Release da, müssen die Änderungen durch den PO und den technischen Dienstleister abgeschätzt und eine Aufwandsschätzung für das Update erarbeitet werden. Der technische Dienstleister soll versuchen zu erkennen, welche Änderungen besonders zeitaufwändig bzw. Implikationen für die bereits durchgeführten Anpassungen der Zürcher Plattform mit sich bringen.
-3. Abwarten Aktualisierungen der Module. Als nächstes muss abgewartet werden, bis die Module (z.B. Decidim Awesome und der Term Customizer) ebenfalls auf die neue Decidim-Version gebracht werden.
-4. Dieser Zeitraum soll genutzt werden, um Erfahrungsberichte von Plattformen einzuholen, die das Update bereits durchgeführt haben und dauert erfahrungsgemäss min. 3 Monate.
-5. Sind die Drittmodule auf einem aktuellen Stand, kann mit den eigentlichen Update-Arbeiten begonnen werden. In Absprache mit dem Projektteam und der STEZ wird das Update auf die INT ausgerollt.
-6. Auf der INT wird das Update ausführlich getestet und grössere Änderungen dokumentiert (bspw. im Update-Blog, Anpassung der Manuals). Bei schwerwiegenden Änderungen werden die prozessdurchführende Personen informiert (z.B. per Plattform-Newsletter)
-7. In Absprache mit allen auf der Plattform laufenden Prozess wird ein geeigneter Termin für einen Prod-Release geplant (siehe A.1).
+## Beiträge verbergen
+Treten Spam-Beiträge auf, so müssen diese möglichst schnell im Frontend per Click auf das Fähnchen-Icon nebst dem Beitrag/Vorschlag/Nutzenden gemeldet werden. Alle Plattformadmins/moderatoren werden direkt per Mail benachrichtigt und können im Backend unter dem Reiter "Globale Moderationen" den Beitrag verbergen.
+
+**WICHTIG:** Nicht nur den Beitrag melden, sondern gleich den Nutzenden blockieren!
+
+## Nutzende blockieren
+
+Nutzende können im Backend unter «Benutzer» > Teilnehmer verwaltet werden. Ein Nutzer kann per Click auf das entsprechende Symbol und Angabe einer Begründung gesperrt werden, bspw. mit: 
+
+> Guten Tag,
+> Wir werten Ihr Konto als Spam-Konto. Es wird deshalb blockiert. Falls Sie sich unrecht behandelt fühlen, kontaktieren Sie uns bitte via Kontaktformular. 
+> Freundliche Grüsse, 
+> das «Mitwirken an Zürichs Zukunft»-Team
+
+### Massenhaftes Blockieren
+
+Ab und an lohnt es sich, eine gründliche Suche nach Spam-Accounts zu machen und diese zu löschen. Als «Trick» empfiehlt es sich hier, nach Keywords zu suchen, die die Spam-Accounts häufig im Namen haben. Eine Auswahl:
+`casino, bet, cash, blog, escort, soccer, football, stream, gaming, merch, slots, crypto, coin`
+Somit können Accounts effizient gefunden und blockiert werden
