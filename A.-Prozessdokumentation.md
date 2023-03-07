@@ -203,3 +203,16 @@ Nutzende können im Backend unter «Benutzer» > Teilnehmer verwaltet werden. Ei
 Ab und an lohnt es sich, eine gründliche Suche nach Spam-Accounts zu machen und diese zu löschen. Als «Trick» empfiehlt es sich hier, nach Keywords zu suchen, die die Spam-Accounts häufig im Namen haben. Eine Auswahl:
 `casino, bet, cash, blog, escort, soccer, football, stream, gaming, merch, slots, crypto, coin`
 Somit können Accounts effizient gefunden und blockiert werden
+
+***
+
+# A.7 Prozesse abschliessen
+Abgeschlossene Prozesse bringen einige letzte Änderungen mit sich. Ein Prozess gilt als abgeschlossen, wenn keine Interaktionsmöglichkeiten mit den Decidim-Funktionen mehr benötigt werden und ein Endresultat, z.B. ein Schlussbericht, verfügbar ist.
+Folgende Massnahmen müssen getroffen werden:
+1. Die Veröffentlichung aller Prozesskomponenten ist zurückzuziehen, so dass nur noch die Übersichtsseite da steht.
+2. Alle zu speichernde Daten (z.B. Umfrageergebnisse) sind herunterzuladen und auf Decidim zu löschen.
+3. Die Komponenten sollen, wenn möglich, gelöscht werden. Ansonsten bleiben sie einfach unveröffentlicht.
+4. Im Term Customizer ist im Set `Mitwirken_prod_abgeschlosseneProzesse` eine Einschränkung (mittels Klick auf das Stift-Symbol) auf den abzuschliessenden Prozess zu erstellen.
+![Bildschirm­foto 2023-03-07 um 14 05 23](https://user-images.githubusercontent.com/60926257/223430471-02b82122-540e-4ca3-9b33-4db5235c474f.png)
+5. Auf Decidim Awesome unter "Eigene Styles" ist eine Einschränkung für den Prozess für die Grafik-Gruppe `proc_archivierteprozesse` auszuwählen.
+![Bildschirm­foto 2023-03-07 um 14 06 28](https://user-images.githubusercontent.com/60926257/223431346-f131e9c7-4ddf-4c7a-a754-ff52a39d2842.png)
