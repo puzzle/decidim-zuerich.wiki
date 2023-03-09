@@ -206,13 +206,16 @@ Somit können Accounts effizient gefunden und blockiert werden
 
 ***
 
-# A.7 Prozesse abschliessen
-Abgeschlossene Prozesse bringen einige letzte Änderungen mit sich. Ein Prozess gilt als abgeschlossen, wenn keine Interaktionsmöglichkeiten mit den Decidim-Funktionen mehr benötigt werden und ein Endresultat, z.B. ein Schlussbericht, verfügbar ist.
-Folgende Massnahmen müssen getroffen werden:
-1. Die Veröffentlichung aller Prozesskomponenten ist zurückzuziehen, so dass nur noch die Übersichtsseite da steht.
-2. Alle zu speichernde Daten (z.B. Umfrageergebnisse) sind herunterzuladen und auf Decidim zu löschen.
-3. Die Komponenten sollen, wenn möglich, gelöscht werden. Ansonsten bleiben sie einfach unveröffentlicht.
-4. Im Term Customizer ist im Set `Mitwirken_prod_abgeschlosseneProzesse` eine Einschränkung (mittels Klick auf das Stift-Symbol) auf den abzuschliessenden Prozess zu erstellen.
+# A.7 Prozessabschluss & -archivierung
+Abgeschlossene Prozesse bringen einige letzte Änderungen mit sich, wir reden dabei zuerst vom «Einfrieren», dem unterbinden einer weiteren Beteiligung, und am Schluss vom «Archivieren» eines Prozesses.
+
+Ein Prozess kann archiviert werden, wenn die Verantwortliche Organisationseinheit bzw. die Projektleitenden dafür das OK geben. Meist ist dies der Fall, wenn das Gesamtprojekt, in dessen Rahmen die Partizipation durchgeführt wurde, abgeschlossen ist und ein Endresultat, z.B. ein Schlussbericht zum Partizipationsprozess verfügbar ist. Folgende Massnahmen müssen getroffen werden:
+1. Alle generierten Daten (z.B. Umfrageergebnisse) können durch die Projektverantwortlichen heruntergeladen werden (CSV, Excel, PDF) und im Rahmen des Gesamtprojektes archiviert werden.
+2. Der Schlussbericht soll hochgeladen und ein Link auf das Projekt in der städtischen Website aufgenommen werden.
+Auf der Plattform werden anschliessend alle generierten Daten so weit möglich gelöscht.
+3. Die Veröffentlichung aller Prozesskomponenten ist zurückzuziehen, so dass nur noch die Übersichtsseite da steht.
+4. Die Komponenten sollen, wenn möglich, gelöscht werden. Ansonsten bleiben sie einfach unveröffentlicht.
+5. Im Term Customizer ist im Set `Mitwirken_prod_abgeschlosseneProzesse` eine Einschränkung (mittels Klick auf das Stift-Symbol) auf den abzuschliessenden Prozess zu erstellen.
 ![Bildschirm­foto 2023-03-07 um 14 05 23](https://user-images.githubusercontent.com/60926257/223430471-02b82122-540e-4ca3-9b33-4db5235c474f.png)
-5. Auf Decidim Awesome unter "Eigene Styles" ist eine Einschränkung für den Prozess für die Grafik-Gruppe `proc_archivierteprozesse` auszuwählen.
+6. Auf Decidim Awesome unter "Eigene Styles" ist eine Einschränkung für den Prozess für die Grafik-Gruppe `proc_archivierteprozesse` auszuwählen.
 ![Bildschirm­foto 2023-03-07 um 14 06 28](https://user-images.githubusercontent.com/60926257/223431346-f131e9c7-4ddf-4c7a-a754-ff52a39d2842.png)
