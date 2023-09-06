@@ -98,6 +98,7 @@ Sprachfiles werden von Decidim direkt in den Code eingebaut. Je nach Tenant/Proz
 Das Grundsprachfile ist das [Crowdin](https://crowdin.com/project/decidim)-Sprachfile, welches standardmässig mit Decidim kommt und von der Meta Decidim Community verwaltet wird. Es kann (und sollte nicht) über dieses Projekt verändert werden, sondern entweder durch:
 1) einer Eingabe direkt auf Crowdin (kommt allen Decidim Usern zu Gute)
 2) durch eine der nachfolgenden Ebenen (prioritär bei diesem Projekt).
+Im Sommer 2023 wurde das gesamte Deutsche Sprachfile auf einen aktuellen Stand gebracht, sodass fehlerhafte Übersetzungen nicht mehr vorkommen sollten. Bei einem langfristigen Plattformbetrieb lohnt es sich, sich direkt am Crowdin-File zu beteiligen, das so technische Fehler durch fehlende Übersetzungen verhindert werden können.
 
 ## Second-Level: Decidim Sprachfile
 Das Sprachfile umfasst die Grundbegriffe Decidims und wird direkt im File, d.h. im Code und nicht über Decidim, angepasst. Das wird automatisch für alle Tenants übernommen. Deshalb sollte das Sprachfile die absolut essenziellen Begriffe, welche für alle Plattformen gleich benutzt werden, aufführen. Es sollte, auch aufgrund möglicher schwerwiegender Auswirkungen auf die Plattform, so selten wie möglich angepasst werden (z.B. wenn nach einem neuen Decidim Update Übersetzungen fehlen bzw. aktualisiert werden müssen). Das Sprachfile bildet die Grundlage der Überschreibungen durch den Term-Customizer.
@@ -108,6 +109,10 @@ Das Sprachfile kann direkt über Github angepasst werden. Es befindet sich im Or
 
 ## Third-Level: Term-Customizer
 Alle weiteren Übersetzungen (Grundübersetzungen, Tenant- und Prozessanpassungen) können mit dem Plugin Term-Customizer im Decidim-Backend bearbeitet werden. Der Term-Customizer funktioniert so, dass Sammlungen von übersetzten Begriffen (_Translation Sets_) erstellt werden, welche dann entweder auf die ganze Plattform oder nur für einzelne Prozesse/Organisationen/Komponenten usw. Anwendung finden (_Scoping_). Somit entstehen zahlreiche Sets, die sich teilweise gegenseitig überschreiben (z.B. wenn ein Set für die ganze Plattform und eines nur für einen Prozess denselben Begriff übersetzen), und es ist wichtig, hier eine Übersicht zu behalten. Nachfolgend wird eine Konvention definiert, die dem Term-Customizer eine bedienungsfreundliche Struktur verschaffen soll. Die Idee ist, dass die Set-Titel jeweils die Anwendungsstufe beinhalten und somit die Sets nach Anwendungsebene gruppieren. Zuoberst sollen die Grundübersetzungssets und zuunterst die Prozess/Komponentenabhängige Sets erscheinen.
+
+### Funktionsweise des Term Customizers
+Der Term Customizer ist ein externes Modul, welches von der finnischen Firma Mainio Tech entwickelt und betrieben wird. Die Benutzung des Term Customizers erfordert einige Kniffe, die hier beschrieben sind. 
+
 ### Tenantübergreifende Übersetzungen
 Decidim listet nicht alle Grundübersetzungen im Sprachfile auf und verwendet teilweise fehlerhafte übersetzte Begriffe. Deshalb sind auch hier Anpassungen notwendig. Diese Übersetzungen sollen auf allen Plattformen den gleichen Stand aufweisen. Aus diesem Grund werden die jeweils aktuellen Grundübersetzungen als .Zip hier hochgeladen und können so auf Quartier- und Mitwirken-Plattform in der Int- und Prod-Umgebungen importiert werden.
 
