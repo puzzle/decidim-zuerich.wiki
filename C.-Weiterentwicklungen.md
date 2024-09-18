@@ -107,3 +107,32 @@ https://github.com/puzzle/decidim-zuerich/issues/351
 
 ## Commits
 https://github.com/puzzle/decidim-zuerich/commit/7a8414dd53d3c110f0bdd38024cd8d0930e7ca37
+
+***
+
+# C.4 Anmeldungen zu Veranstaltungen ohne Konto ermöglichen
+Die Stadt Zürich hat gemeinsam mit der Stadt Toulouse das Module [Guest meeting registrations](https://github.com/alecslupu-pfa/guest-meeting-registration) mitfinanziert. Es ermöglicht, dass zur Anmeldung an einer Veranstaltung kein Konto auf der Plattform notwendig ist.
+
+**Einstellungen**
+Diese Einstellungen stehen vorerst nur Plattformadmins zur Verfügung und wirken global.
+
+<img width="834" alt="Bildschirmfoto 2024-09-18 um 10 04 23" src="https://github.com/user-attachments/assets/37ab380d-9748-4d63-bf8c-b928d8aad731">
+
+**Enable guest registration**
+Das Modul wird aktiviert und Besuchende können sich zu Veranstaltungen anmelden, ohne ein Konto erstellen zu müssen. Standardmässig wird ihnen bei der Veranstaltungsanmeldung ein Dialog angezeigt, bei dem sie auswählen können, ob sie sich mit einem Konto oder als Gast anmelden möchten.
+
+**Enable registration confirmation**
+Wenn man sich ohne Konto anmeldet, muss man bei aktiviertem Häkchen zuerst den per E-Mail versandten Bestätigungslink anklicken, bevor die Anmeldung gültig ist. Damit wird die E-Mail-Adresse validiert (Spamschutz).
+
+**Enable cancellation**
+Gastanmeldungen können ihre Anmeldung zurückziehen. Sie können dies einerseits direkt über die Plattform bei der Veranstaltung tun, solange der Session Token noch gültig ist (also auf dem gleichen Gerät). Andererseits erhalten sie nach erfolgter Anmeldung ein Bestätigungsmail, der auch ein Abmeldelink enthält.
+
+**Disable account confirmation**
+Mit dieser Einstellung wird das oben erwähnte Pop-Up zur Nachfrage der Kontoart übersprungen. Damit werden uneingeloggte Menschen direkt als Gast angemeldet und eingeloggte Menschen über das normale Anmeldeverfahren.
+
+***
+## Tickets
+https://github.com/puzzle/decidim-zuerich/issues/459
+
+## Commits
+https://github.com/puzzle/decidim-zuerich/commit/c14a039d4b790560729825598d4b4af4157be9fa
