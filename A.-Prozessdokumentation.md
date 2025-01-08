@@ -121,7 +121,7 @@ Bezeichnung als `admin_Setname`. <br>
 Beispiel: `admin_Veranstaltungen` -> Bezeichnet das Set der angepassten Begriffe in der Vorschlagskomponente.
 
 **Download**
-Hier können die aktuellen Sets heruntergeladen werden: [Download (Stand 7.01.22)](https://drive.google.com/file/d/1cExEeC8c20F5RycbNinHo1fSPYoROzzo/view?usp=sharing)
+Hier können die aktuellen Sets heruntergeladen werden: [Download (Stand 7.01.25)](https://drive.google.com/open?id=1PGvsaGEFX71_lW3yxxvRMJVBdndvZ_ow&usp=drive_fs)
 <br>
 **Falls Anpassungen an diesen Sets für alle Plattformen vorgenommen werden, bitte erneut hochladen. Ansonsten Begriffe mit eigenen Sets überschreiben.**
 ### Tenantspezifische Übersetzungen
