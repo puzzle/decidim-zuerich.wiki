@@ -167,7 +167,9 @@ Nun kann mittels Klick auf «Neuer Zugangslink»/«New Share Token» mit der Kon
 Anschliessend kann der Link verschickt werden. Er kann im Übersichtsmenü direkt kopiert oder angesehen werden, als auch die Einstallungen geändert werden.
 
 <img width="1216" alt="Screenshot 2025-01-09 at 11 22 00" src="https://github.com/user-attachments/assets/ad690712-9580-46a4-8745-9f25102290b9" />
+
 ***
+
 ## Tickets
 https://github.com/puzzle/decidim-zuerich/issues/450
 
