@@ -139,16 +139,25 @@ https://github.com/puzzle/decidim-zuerich/commit/c14a039d4b790560729825598d4b4af
 
 ***
 
-# C.4 Prozess & Komponenten halböffentlich Teilen
+# C.4 Prozesse, Organisationen & Komponenten halböffentlich teilen
 
-Unter bestimmten Umständen kann es nötig sein, ein Prozess/eine Komponente nur einer spezifischen Zielgruppe zur Verfügung zu stellen. Diese "halböffentlichen" Prozesse werden über einen speziellen Link geteilt (gleich wie z.B. in Google Docs). Das Verfahren läuft über sogenannte Share Tokens, welche wie Passwörter fungieren, und an die URL angehängt werden.
+Unter bestimmten Umständen kann es nötig sein, ein Prozess/eine Komponente nur einer spezifischen Zielgruppe zur Verfügung zu stellen. Diese "halböffentlichen" Prozesse werden über einen speziellen Link geteilt (gleich wie z.B. in Google Docs). Das Verfahren läuft über sogenannte Share Tokens, welche wie Passwörter fungieren, und an die URL angehängt werden. Diese Funktion ersetzt die bestehende Share Token-Funktion aufgrund der eingeschränkten Nutzbarkeit und ist ab Decidim V0.29 teil des Cores.
 
-## Prozess teilen
-Ein Prozess zu teilen geht
+## Prozess/Organisation teilen
+Die Einstellungen finden sich im Prozess/Organisationsmenü unter «Zugangslinks» bzw. «Share Tokens». 
+
+<img width="231" alt="Screenshot 2025-01-09 at 11 06 36" src="https://github.com/user-attachments/assets/2a431937-7eec-4c96-8535-90349692678a" />
+
+**Wichtig**: um einen Prozess zu teilen darf er nicht veröffentlicht werden – ansonsten ist er für alle sichtbar. 
 
 ## Komponente teilen
+Diese Funktion dient dazu, in einem veröffentlichten Prozess eine halböffentliche Komponente zu haben (z.B. für eine Umfrage nur mit gewissen Stakeholdern). Dazu in der Übersicht zu den Komponenten auf der gewünschten Komponente auf den Pfeil drücken.
 
-##Share Token/Zugangslink einrichten
+<img width="1217" alt="Screenshot 2025-01-09 at 11 15 49" src="https://github.com/user-attachments/assets/9e63b29d-53b2-430a-a55f-c200c395d1f6" />
+
+**Wichtig**: Damit Zugangslinks für einzelne Komponenten funktionieren, muss der Prozess / die Organisation veröffentlicht sein und die jeweilige Komponente "unveröffentlicht".
+
+## Share Token/Zugangslink einrichten
 
 
 ***
