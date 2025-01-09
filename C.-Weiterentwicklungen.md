@@ -136,3 +136,19 @@ https://github.com/puzzle/decidim-zuerich/issues/459
 
 ## Commits
 https://github.com/puzzle/decidim-zuerich/commit/c14a039d4b790560729825598d4b4af4157be9fa
+
+***
+
+# C.4 Prozess & Komponenten halböffentlich Teilen
+
+Unter bestimmten Umständen kann es nötig sein, ein Prozess/eine Komponente nur einer spezifischen Zielgruppe zur Verfügung zu stellen. Diese "halböffentlichen" Prozesse werden über einen speziellen Link geteilt (gleich wie z.B. in Google Docs). Das Verfahren läuft über sogenannte Share Tokens, welche wie Passwörter fungieren, und an die URL angehängt werden.
+
+## Prozess teilen
+Ein Prozess zu teilen geht
+
+## Komponente teilen
+
+##Share Token/Zugangslink einrichten
+
+
+***
