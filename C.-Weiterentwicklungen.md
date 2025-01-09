@@ -139,7 +139,7 @@ https://github.com/puzzle/decidim-zuerich/commit/c14a039d4b790560729825598d4b4af
 
 ***
 
-# C.4 Prozesse, Organisationen & Komponenten halböffentlich teilen
+# C.5 Prozesse, Organisationen & Komponenten halböffentlich teilen
 
 Unter bestimmten Umständen kann es nötig sein, ein Prozess/eine Komponente nur einer spezifischen Zielgruppe zur Verfügung zu stellen. Diese "halböffentlichen" Prozesse werden über einen speziellen Link geteilt (gleich wie z.B. in Google Docs). Das Verfahren läuft über sogenannte Share Tokens, welche wie Passwörter fungieren, und an die URL angehängt werden. Diese Funktion ersetzt die bestehende Share Token-Funktion aufgrund der eingeschränkten Nutzbarkeit und ist ab Decidim V0.29 teil des Cores.
 
@@ -164,5 +164,13 @@ Nun kann mittels Klick auf «Neuer Zugangslink»/«New Share Token» mit der Kon
 * **Nur registrierte?** Ob eine Teilnehmende angemeldet sein muss (_Ja_) oder nicht (_Nein_)
 
 ## Share Token/Zugangslink verwenden
+Anschliessend kann der Link verschickt werden. Er kann im Übersichtsmenü direkt kopiert oder angesehen werden, als auch die Einstallungen geändert werden.
 
+<img width="1216" alt="Screenshot 2025-01-09 at 11 22 00" src="https://github.com/user-attachments/assets/ad690712-9580-46a4-8745-9f25102290b9" />
 ***
+## Tickets
+https://github.com/puzzle/decidim-zuerich/issues/450
+
+## Commits
+https://github.com/puzzle/decidim-zuerich/commit/0c57733d249e62f164dd9d44de394561d9b82733
+Zeigt currently auf PokeCode Repo, bis Upgrade auf 0.29 erfolgt (dann ausbauen).
