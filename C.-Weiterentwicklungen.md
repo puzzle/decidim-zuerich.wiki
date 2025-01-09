@@ -158,6 +158,11 @@ Diese Funktion dient dazu, in einem veröffentlichten Prozess eine halböffentli
 **Wichtig**: Damit Zugangslinks für einzelne Komponenten funktionieren, muss der Prozess / die Organisation veröffentlicht sein und die jeweilige Komponente "unveröffentlicht".
 
 ## Share Token/Zugangslink einrichten
+Nun kann mittels Klick auf «Neuer Zugangslink»/«New Share Token» mit der Konfiguration begonnen werden. Es stehen folgende Einstellungen zur Verfügung: 
+* **Zugangschlüssel**: _Automatisch_ setzt den Token bzw. das Passwort automatisch. _Personalisiert_ ermöglicht es, manuell einen Code zu setzen (falls er z.B. einfach merkbar sein soll). Vorsicht, ein gesetzter Code kann natürlich auch einfacher erraten werden.
+* **Läuft ab am**: _Niemals_ heisst der Link ist für immer gültig, unter _personalisiert_ kann ein Enddatum gesetzt werden.
+* **Nur registrierte?** Ob eine Teilnehmende angemeldet sein muss (_Ja_) oder nicht (_Nein_)
 
+## Share Token/Zugangslink verwenden
 
 ***
