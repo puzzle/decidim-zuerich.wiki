@@ -224,3 +224,11 @@ Auf der Plattform werden anschliessend alle generierten Daten so weit möglich g
 ![Bildschirm­foto 2023-03-07 um 14 05 23](https://user-images.githubusercontent.com/60926257/223430471-02b82122-540e-4ca3-9b33-4db5235c474f.png)
 6. Auf Decidim Awesome unter "Eigene Styles" ist eine Einschränkung für den Prozess für die Grafik-Gruppe `proc_archivierteprozesse` auszuwählen.
 ![Bildschirm­foto 2023-03-07 um 14 06 28](https://user-images.githubusercontent.com/60926257/223431346-f131e9c7-4ddf-4c7a-a754-ff52a39d2842.png)
+
+***
+
+# A.7 CSS Anpassungen mittels Decidim Awesome
+
+Im Backend der Plattform befindet sich unter Decidim Awesome die Kategorie "Eigene Style". Darunter können einzelne CSS-Files angelegt werden, die das Decidim Stammdesign überschreiben. Mittels Constraints kann, wie beim Term Customizer, eingestellt werden, das einzelne Felder nur für einzelne Prozesse/Organisationen gelten.
+
+Sowohl MeinQuartier (Übertragung des Design-Konzepts) als auch Mitwirken an Zürichs Zukunft (Reskinning gemäss DesignSystem der Stadt Zürich) verfügen über Files, die jeweils für die gesamte Plattform gelten. Diese können hier (Stand Januar 2025) heruntergeladen werden: **[Download Files](https://drive.google.com/drive/folders/1Sj24De0LLhgAomcfCZVrL_w6R_G9phuj?usp=sharing)**
