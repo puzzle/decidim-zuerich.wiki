@@ -1,5 +1,5 @@
 # A.1 Github-Workflow
-Wir arbeiten Ticket-basiert unter Projects - «Umsetzung 2022» (für «Mitwirken an Zürichs Zukunft») und «Quartierplattform». Der Workflow eines Tickets (auch Issue genannt) verläuft durch die folgenden Spalten von links nach rechts.
+Wir arbeiten Ticket-basiert unter Projects - «Basisplattform Mitwirken Umsetzung» (für «Mitwirken an Zürichs Zukunft») und «Quartierplattform». Der Workflow eines Tickets (auch Issue genannt) verläuft durch die folgenden Spalten von links nach rechts.
 
 > Hinweis: Vielen Dank an die [Stadt Luzern](https://github.com/stadtluzern/decidim-ocl/wiki), von denen wir diese Prozessdokumentation übernehmen und anpassen durften.
 
