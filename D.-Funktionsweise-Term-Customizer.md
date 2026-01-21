@@ -37,5 +37,7 @@ Anschliessend kannst du mit Klick auf das Stiftsymbol einen Key bearbeiten und d
 Damit deine Key-Anpassungen Wirkung entfalten, ist als abschliessender Schritt das leeren des Plattform-Chaches nötig. Gehe dazu auf die Startseite des Term-Customizers und wähle im Menü den Knopf «Cache leeren». Wenn du dies nicht tun, sind die alten Begriffe weiterhin im Cache gespeichert und werden dementsprechend angezeigt.
 <img width="1896" alt="Screenshot 2025-02-27 at 10 45 01" src="https://github.com/user-attachments/assets/c9bb2976-78fc-4f03-be0f-591311017843" />
 
+## Versionierung der Sets
 
-
+Die wichtigsten, plattformweiten Term-Customizer-Sets werden regelmässig als CSV exportiert und im Repository **[Urban-Equipe/decidim-zurich-term-customizer-files](https://github.com/Urban-Equipe/decidim-zurich-term-customizer-files)** versioniert.  
+So kann der jeweils auf den Plattformen aktive Stand der Übersetzungen jederzeit nachvollzogen und bei Bedarf wiederhergestellt werden.

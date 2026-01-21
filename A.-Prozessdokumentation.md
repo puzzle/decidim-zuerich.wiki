@@ -116,13 +116,14 @@ Der Term Customizer ist ein externes Modul, welches von der finnischen Firma Mai
 ### Tenantübergreifende Übersetzungen
 Decidim listet nicht alle Grundübersetzungen im Sprachfile auf und verwendet teilweise fehlerhafte übersetzte Begriffe. Deshalb sind auch hier Anpassungen notwendig. Diese Übersetzungen sollen auf allen Plattformen den gleichen Stand aufweisen. Aus diesem Grund werden die jeweils aktuellen Grundübersetzungen als .Zip hier hochgeladen und können so auf Quartier- und Mitwirken-Plattform in der Int- und Prod-Umgebungen importiert werden.
 
+Die jeweils aktuellen, plattformweiten Term-Customizer-Sets (CSV-Exporte) werden zusätzlich versioniert im Repository **[Urban-Equipe/decidim-zurich-term-customizer-files](https://github.com/Urban-Equipe/decidim-zurich-term-customizer-files)** gepflegt.
+
 **Konvention**
 Bezeichnung als `admin_Setname`. <br>
 Beispiel: `admin_Veranstaltungen` -> Bezeichnet das Set der angepassten Begriffe in der Vorschlagskomponente.
 
-**Download**
-Hier können die aktuellen Sets heruntergeladen werden: [Download (Stand 7.01.25)](https://drive.google.com/open?id=1PGvsaGEFX71_lW3yxxvRMJVBdndvZ_ow&usp=drive_fs)
-<br>
+**Download / Versionierung**
+Die aktuellen, für alle Tenants gültigen Sets werden als CSV hier gepflegt: **[decidim-zurich-term-customizer-files](https://github.com/Urban-Equipe/decidim-zurich-term-customizer-files)**.
 **Falls Anpassungen an diesen Sets für alle Plattformen vorgenommen werden, bitte erneut hochladen. Ansonsten Begriffe mit eigenen Sets überschreiben.**
 ### Tenantspezifische Übersetzungen
 Gewisse Sets gelten für die ganze Plattform (Mitwirken- oder Quartierplattform), sowohl für die Integrations- als auch für die Produktionsumgebung
@@ -231,4 +232,4 @@ Auf der Plattform werden anschliessend alle generierten Daten so weit möglich g
 
 Im Backend der Plattform befindet sich unter Decidim Awesome die Kategorie "Eigene Style". Darunter können einzelne CSS-Files angelegt werden, die das Decidim Stammdesign überschreiben. Mittels Constraints kann, wie beim Term Customizer, eingestellt werden, das einzelne Felder nur für einzelne Prozesse/Organisationen gelten.
 
-Sowohl MeinQuartier (Übertragung des Design-Konzepts) als auch Mitwirken an Zürichs Zukunft (Reskinning gemäss DesignSystem der Stadt Zürich) verfügen über Files, die jeweils für die gesamte Plattform gelten. Diese können hier (Stand Januar 2025) heruntergeladen werden: **[Download Files](https://drive.google.com/drive/folders/1Sj24De0LLhgAomcfCZVrL_w6R_G9phuj?usp=sharing)**
+ Mitwirken an Zürichs Zukunft (Reskinning gemäss DesignSystem der Stadt Zürich) verfügt über Files, die jeweils für die gesamte Plattform gelten. Diese Stylesheets werden im Repository **[Urban-Equipe/decidim-zurich-css-styles](https://github.com/Urban-Equipe/decidim-zurich-css-styles)** versioniert und können dort eingesehen und heruntergeladen werden. Ausserdem befindet sich dort die Naming-Konvention zum korrekten Laden der Dateien.
