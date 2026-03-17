@@ -168,6 +168,12 @@ Anschliessend kann der Link verschickt werden. Er kann im Übersichtsmenü direk
 
 <img width="1216" alt="Screenshot 2025-01-09 at 11 22 00" src="https://github.com/user-attachments/assets/ad690712-9580-46a4-8745-9f25102290b9" />
 
+## Share Tokens & Umfragen
+Bei Umfragen wird im unveröffentlichten Zustand ein Banner platziert, dass auf die Nicht-Veröffentlichung hinweist. Bei der Verwendung der Share-Tokens erscheint dieses Banner auf unerwünschter Weise. Als Lösung kann mit den Decidim Awesome Custom Styles im Feld d2 ein Scope gesetzt werden, um dieses Banner Umfragespezifisch auszublenden. 
+
+<img width="1474" height="439" alt="Bildschirmfoto 2026-03-16 um 17 11 22" src="https://github.com/user-attachments/assets/07d650e4-533b-486b-9c70-add7d70b7549" />
+
+
 ***
 
 ## Tickets
