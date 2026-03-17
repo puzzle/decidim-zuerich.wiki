@@ -233,3 +233,30 @@ Auf der Plattform werden anschliessend alle generierten Daten so weit möglich g
 Im Backend der Plattform befindet sich unter Decidim Awesome die Kategorie "Eigene Style". Darunter können einzelne CSS-Files angelegt werden, die das Decidim Stammdesign überschreiben. Mittels Constraints kann, wie beim Term Customizer, eingestellt werden, das einzelne Felder nur für einzelne Prozesse/Organisationen gelten.
 
  Mitwirken an Zürichs Zukunft (Reskinning gemäss DesignSystem der Stadt Zürich) verfügt über Files, die jeweils für die gesamte Plattform gelten. Diese Stylesheets werden im Repository **[Urban-Equipe/decidim-zurich-css-styles](https://github.com/Urban-Equipe/decidim-zurich-css-styles)** versioniert und können dort eingesehen und heruntergeladen werden. Ausserdem befindet sich dort die Naming-Konvention zum korrekten Laden der Dateien.
+
+***
+
+# A.8 Benachrichtigungen
+
+Decidim informiert Teilnehmende über relevante Ereignisse auf der Plattform. Die folgenden Abschnitte beschreiben, welche Inhalte Benachrichtigungen auslösen und wie die Versandhäufigkeit konfiguriert werden kann.
+
+## Benachrichtigungsinhalte
+
+Welche Aktionen auf der Plattform Benachrichtigungen auslösen, ist in der offiziellen Decidim-Dokumentation beschrieben. Die Übersicht unterscheidet zwischen betroffenen Nutzenden, Followern und Administratorinnen:
+
+**[Welche Ereignisse Benachrichtigungen auslösen](https://docs.decidim.org/en/develop/admin/features/participant_actions/notifications)** — Decidim Docs
+
+Beispiele: Neue Kommentare unter Vorschlägen, Veröffentlichung von Blogbeiträgen, Änderungen am Status von Vorschlägen, Einladungen zu Nutzergruppen, neue Phasen in Partizipationsprozessen usw.
+
+## Versandhäufigkeit
+
+Die Standardeinstellung für Benachrichtigungen ist der **tägliche Digest** (daily digest). Teilnehmende erhalten einmal pro Tag eine E-Mail mit allen Benachrichtigungen des vergangenen Tages.
+
+Die Versandhäufigkeit kann in den **Benachrichtigungseinstellungen** des Nutzerkontos geändert werden:
+
+- **Täglich** (Standard): Einmal pro Tag ein Digest mit allen Benachrichtigungen
+- **Wöchentlich**: Einmal pro Woche ein Digest
+- **Echtzeit**: Jede Benachrichtigung wird sofort per E-Mail versendet
+
+**Hinweis:** Private Nachrichten (Conversations) werden immer in Echtzeit versendet, unabhängig von der gewählten Versandhäufigkeit.
+
